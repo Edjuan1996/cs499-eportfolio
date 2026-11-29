@@ -9,16 +9,16 @@ I am a software engineer on the F-22 mod team at Lockheed Martin. This ePortfoli
 [Travlr Getaways](https://github.com/Edjuan1996/CS499-Capstone-Travlr-App)  
 Service layer, route protection, and centralized error handling.
 
-[Milestone Two Narrative (PDF)](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/Milestone_Two_Narrative.pdf)
+[Milestone Two Narrative (PDF)](./Milestone_Two_Narrative.pdf)
 
 ### Algorithms and Data Structures
-[ProjectOne – Big-O Analysis](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/ProjectOne.zip)  
+[ProjectOne – Big-O Analysis](./ProjectOne.zip)  
 HashMap operations documented with average-case O(1) complexity.
 
-[Milestone Three Narrative (PDF)](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/Milestone_Three_Narrative.pdf)
+[Milestone Three Narrative (PDF)](./Milestone_Three_Narrative.pdf)
 
 ### Databases
-[ProjectOne – SQLite Implementation](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/ProjectOne_Enhancement.zip)  
+[ProjectOne – SQLite Implementation](./ProjectOne_Enhancement.zip)  
 Persistent storage with normalized tables, primary keys, constraints, and parameterized queries.
 
-[Milestone Four Narrative (PDF)](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/Milestone_Four_Narrative.pdf)
+[Milestone Four Narrative (PDF)](./Milestone_Four_Narrative.pdf)
