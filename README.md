@@ -6,19 +6,19 @@ I am a software engineer on the F-22 mod team at Lockheed Martin. This ePortfoli
 ## Artifacts
 
 ### Software Design and Engineering
-[Travlr Getaways](link-to-your-travlr-repo)  
+[Travlr Getaways](https://github.com/Edjuan1996/CS499-Capstone-Travlr-App)  
 Service layer, route protection, and centralized error handling.
 
-https://github.com/Edjuan1996/cs499-eportfolio/blob/main/Milestone_Two_Narrative.pdf
+[Milestone Two Narrative (PDF)](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/Milestone_Two_Narrative.pdf)
 
 ### Algorithms and Data Structures
-[ProjectOne – Big-O Analysis](link-to-algorithms-version)  
+[ProjectOne – Big-O Analysis](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/ProjectOne.zip)  
 HashMap operations documented with average-case O(1) complexity.
 
-https://github.com/Edjuan1996/cs499-eportfolio/blob/main/Milestone_Three_Narrative.pdf
+[Milestone Three Narrative (PDF)](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/Milestone_Three_Narrative.pdf)
 
 ### Databases
-[ProjectOne – SQLite Implementation](link-to-database-version)  
+[ProjectOne – SQLite Implementation](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/ProjectOne_Enhancement.zip)  
 Persistent storage with normalized tables, primary keys, constraints, and parameterized queries.
 
-https://github.com/Edjuan1996/cs499-eportfolio/blob/main/Milestone_Four_Narrative.pdf
+[Milestone Four Narrative (PDF)](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/Milestone_Four_Narrative.pdf)
