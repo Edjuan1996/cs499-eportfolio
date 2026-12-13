@@ -28,3 +28,6 @@ Persistent storage with normalized tables, primary keys, constraints, and parame
 What I learned: Moving from in-memory storage to a real database with parameterized queries improved both persistence and security while keeping the service logic intact.
 
 [Milestone Four Narrative (PDF)](./Milestone_Four_Narrative.pdf)
+
+Code Review Video:
+https://youtu.be/Gsfp8prwouk
