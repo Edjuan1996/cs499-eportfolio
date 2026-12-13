@@ -4,7 +4,7 @@
 I am a software engineer on the F-22 mod team at Lockheed Martin. This ePortfolio showcases three enhanced artifacts from my Computer Science program that demonstrate skills in software design, algorithms and data structures, and databases. My next goal is the OMSCS program to deepen my work in AI and machine learning.
 
 ## Professional Self-Assessment
-[Read my Professional Self-Assessment](./Professional-Self-Assessment)
+[Read my Professional Self-Assessment](https://github.com/Edjuan1996/cs499-eportfolio/blob/main/Professional-Self-Assessment.md)
 
 ## Artifacts
 
